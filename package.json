@@ -1,0 +1,35 @@
+{
+  "name": "hagent-tool-splatoon-3-weapon-random-selector",
+  "version": "0.1.0",
+  "description": "Splatoon 3 weapon draws for Hagent and standalone Node.js programs",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "^24.24.0 || ^26.15.0"
+  },
+  "repository": "github:oz-coden/Hagent-Tool-Splatoon-3-Weapon-Random-Selector",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "examples"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "@hagent/core": "^0.1.1"
+  },
+  "devDependencies": {
+    "@hagent/core": "0.1.1",
+    "@hagent/interface-discord": "0.1.1",
+    "@types/node": "24.19.4",
+    "typescript": "6.0.3"
+  }
+}
