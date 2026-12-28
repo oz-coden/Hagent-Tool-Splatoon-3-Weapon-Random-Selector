@@ -54,6 +54,6 @@ Agent には `tools: [weaponSelector()]` を渡します。Tool 名は `draw_spl
 
 ## データとライセンス
 
-ブキ一覧とカテゴリは [oz-coden の公開データ](https://github.com/oz-coden/splatoon-3-weapon-random-selector-for-discord.js-bot/blob/57a1a5d260bf60b7f6acc7325d2c08bc4418ae5e/splatoon3weapon.js) を使用しています。収録内容はこの版に基づき、ゲームの更新には自動追従しません。更新時は src/catalog.ts、モード表、テストの件数を合わせて確認してください。既存の識別子 spiner_mode は互換性のため維持しています。
+ブキ一覧とカテゴリは [oz-coden の公開データ](https://github.com/oz-coden/discord-related-tools/blob/004ad64060bb19b651e192d9cbf1fb61fec7f6ee/tools/splatoon-3-weapon-selector/splatoon3weapon.js) を使用しています。収録内容はこの版に基づき、ゲームの更新には自動追従しません。更新時は src/catalog.ts、モード表、テストの件数を合わせて確認してください。既存の識別子 spiner_mode は互換性のため維持しています。
 
 [MIT License](LICENSE) · Copyright (c) 2026 oz-coden
