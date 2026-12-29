@@ -1,6 +1,6 @@
 # Hagent Tool · Splatoon 3 Weapon Random Selector
 
-スプラトゥーン3のブキを1つ抽選する Node.js 用のライブラリです。通常モードでは収録した160種から等確率で、カテゴリ指定時は対象カテゴリ内で等確率で選びます。抽選にモデル、Discord 接続、API キーは不要です。
+『スプラトゥーン3』のブキを1つ抽選する Node.js 用のライブラリです。Ver. 12.0.1の対戦用ブキのうち、レプリカを除く全160種を収録しています。通常モードでは全160種から、カテゴリ指定時は対象カテゴリから等確率で選びます。抽選にモデル、Discord 接続、API キーは不要です。
 
 ## セットアップ
 
@@ -54,6 +54,6 @@ Agent には `tools: [weaponSelector()]` を渡します。Tool 名は `draw_spl
 
 ## データとライセンス
 
-ブキ一覧とカテゴリは [oz-coden の公開データ](https://github.com/oz-coden/discord-related-tools/blob/004ad64060bb19b651e192d9cbf1fb61fec7f6ee/tools/splatoon-3-weapon-selector/splatoon3weapon.js) を使用しています。収録内容はこの版に基づき、ゲームの更新には自動追従しません。更新時は src/catalog.ts、モード表、テストの件数を合わせて確認してください。既存の識別子 spiner_mode は互換性のため維持しています。
+ブキ一覧とカテゴリは [oz-coden の公開データ](https://github.com/oz-coden/discord-related-tools/blob/0fe0cf03d7a417ca0c2bd5a13b24602f0f35241a/tools/splatoon-3-weapon-selector/splatoon3weapon.js) を使用しています。収録内容はこの版に基づき、ゲームの更新には自動追従しません。更新時は src/catalog.ts、モード表、テストの件数を合わせて確認してください。既存の識別子 spiner_mode は互換性のため維持しています。
 
 [MIT License](LICENSE) · Copyright (c) 2026 oz-coden

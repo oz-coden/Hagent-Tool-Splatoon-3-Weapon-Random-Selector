@@ -1,6 +1,6 @@
 {
   "name": "hagent-tool-splatoon-3-weapon-random-selector",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Splatoon 3 weapon draws for Hagent and standalone Node.js programs",
   "license": "MIT",
   "type": "module",
